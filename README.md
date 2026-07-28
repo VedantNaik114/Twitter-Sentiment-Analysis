@@ -15,26 +15,6 @@ A Machine Learning web application that predicts whether a tweet expresses **Pos
 
 ---
 
-## 🚀 Demo
-
-### Home Page
-
-> *(Add your screenshot here)*
-
-```
-screenshots/home.png
-```
-
-### Prediction Result
-
-> *(Add your prediction result screenshot here)*
-
-```
-screenshots/result.png
-```
-
----
-
 ## 🛠️ Technologies Used
 
 - Python
