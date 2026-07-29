@@ -102,11 +102,11 @@ http://127.0.0.1:5000
 
 ---
 
-## 📸 Screenshots
-
 ## 📸 Application Preview
-
+## Home
 ![Twitter Sentiment Analysis](screenshots/home.png)
+
+## Prediction
 ![Twitter Sentiment Analysis](screenshots/prediction.png)
 
 ---
