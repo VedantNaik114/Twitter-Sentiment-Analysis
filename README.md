@@ -1,10 +1,10 @@
-# 🐦 Twitter Sentiment Analysis
+# Twitter Sentiment Analysis
 
 A Machine Learning web application that predicts whether a tweet expresses **Positive** or **Negative** sentiment using **Natural Language Processing (NLP)** and **Logistic Regression**. The application is built with **Flask** and provides an interactive web interface for real-time sentiment prediction.
 
 ---
 
-## 📌 Features
+## Features
 
 - Analyze tweet sentiment in real time.
 - Text preprocessing using NLP techniques.
@@ -15,7 +15,7 @@ A Machine Learning web application that predicts whether a tweet expresses **Pos
 
 ---
 
-## 🛠️ Technologies Used
+## Technologies Used
 
 - Python
 - Flask
@@ -29,7 +29,7 @@ A Machine Learning web application that predicts whether a tweet expresses **Pos
 
 ---
 
-## 📂 Project Structure
+## Project Structure
 
 ```
 Twitter-Sentiment-Analysis/
@@ -57,12 +57,12 @@ Twitter-Sentiment-Analysis/
 
 ---
 
-## ⚙️ Installation
+## Installation
 
 ### Clone the repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/Twitter-Sentiment-Analysis.git
+git clone https://github.com/VedantNaik114/Twitter-Sentiment-Analysis.git
 ```
 
 ### Move into the project
@@ -91,7 +91,7 @@ http://127.0.0.1:5000
 
 ---
 
-## 🧠 Machine Learning Pipeline
+## Machine Learning Pipeline
 
 1. Tweet Input
 2. Text Preprocessing
@@ -102,7 +102,7 @@ http://127.0.0.1:5000
 
 ---
 
-## 📸 Application Preview
+## Application Preview
 ## Home
 ![Twitter Sentiment Analysis](screenshots/home.png)
 
@@ -111,7 +111,7 @@ http://127.0.0.1:5000
 
 ---
 
-## 📈 Future Improvements
+## Future Improvements
 
 - Support for Neutral sentiment.
 - BERT-based sentiment analysis.
@@ -121,7 +121,7 @@ http://127.0.0.1:5000
 
 ---
 
-## 👨‍💻 Author
+## Author
 
 **Vedant Naik**
 
