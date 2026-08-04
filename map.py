@@ -45,10 +45,10 @@ def contains_emoji(text):
 
 
 def preprocessing_the_tweet(text):
-    cleaned = clean_tweet(text)
+    cleaned = cleaning_the_tweets(text)
 
     return {
         "clean_text": cleaned,
-        "word_count": count_words(cleaned),
+        "word_count": counting_words(cleaned),
         "has_emoji": contains_emoji(text),
     }
