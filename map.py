@@ -23,6 +23,20 @@ def cleaning_the_tweets(text):
     # Remove extra spaces
     text = re.sub(r"\s+", " ", text).strip()
 
+    
+    text = text.lower()
+
+    # Remove URLs
+    text = re.sub(r"http\S+|www\S+", "", text)
+
+    # Remove mentions
+    text = re.sub(r"@\w+", "", text)
+
+    # Remove hashtags symbol
+    text = re.sub(r"#", "", text)
+
+    
+
     return text
 
 
